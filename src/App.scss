@@ -1,0 +1,50 @@
+$green: #246b57;
+$border: #e0e6e2;
+$muted: #66766e;
+.topbar { height: 73px; padding: 0 26px; display: flex; justify-content: space-between; align-items: center; background: #fff; border-bottom: 1px solid $border; }
+.brand { display: flex; align-items: center; gap: 12px; font-size: 19px; font-weight: 750; letter-spacing: -.5px; small { display: block; color: $muted; font-size: 11px; font-weight: 400; letter-spacing: 0; margin-top: 3px; } }
+.brand-mark { width: 39px; height: 39px; background: $green; color: white; border-radius: 12px; display: grid; place-items: center; position: relative; font-size: 23px; span { position: absolute; right: 3px; top: 1px; font-size: 12px; color: #cbe6bf; } }
+.top-actions { display: flex; align-items: center; gap: 10px; }
+.button { display: flex; align-items: center; gap: 8px; border: 1px solid #c9d7cf; border-radius: 8px; background: #fff; padding: 11px 15px; font-weight: 650; span { font-size: 17px; line-height: 1; } &:hover:not(:disabled) { background: #f0f6f2; } &.primary { background: $green; color: white; border-color: $green; &:hover:not(:disabled) { background: #1b5846; } } }
+.workspace { display: grid; grid-template-columns: 218px minmax(0, 1fr) 320px; height: calc(100vh - 73px); }
+.navigation, .settings { background: #fff; overflow: auto; padding: 24px 17px; }
+.navigation { border-right: 1px solid $border; position: relative; h2 { font-size: 16px; margin-bottom: 18px; } }
+.search { display: flex; gap: 5px; align-items: center; border: 1px solid $border; border-radius: 8px; padding: 7px 9px; color: $muted; span { font-size: 20px; } input { width: 100%; border: 0; padding: 3px 0; outline-offset: 0; font-size: 12px; } }
+.nav-group { margin-top: 26px; h3 { font-size: 11px; font-weight: 650; text-transform: uppercase; letter-spacing: .65px; color: $muted; margin: 0 3px 10px; } }
+.nav-item { display: flex; align-items: center; width: 100%; text-align: left; gap: 10px; padding: 11px 9px; background: #e6f1eb; color: #215b4a; border: 1px solid #d7e6dc; border-radius: 9px; font-weight: 700; small { display: block; margin-top: 4px; font-weight: 400; font-size: 11px; color: #5c7668; } b { margin-left: auto; font-size: 20px; } }
+.nav-symbol { width: 30px; height: 30px; display: grid; place-items: center; background: #d3e7da; border-radius: 7px; font-size: 24px; font-weight: 400; }
+.navigation-footer { margin-top: 25px; color: $muted; font-size: 11px; }
+.empty-search { color: $muted; font-size: 13px; margin-top: 20px; }
+.preview { display: flex; flex-direction: column; min-width: 0; overflow: hidden; background: #edf1ee; }
+.preview-heading { padding: 23px 24px 15px; }
+.breadcrumb { font-size: 11px; font-weight: 600; color: $muted; margin-bottom: 8px; }
+h1 { font-size: 25px; font-weight: 750; letter-spacing: -.6px; }
+.subheading { margin-top: 7px; color: $muted; font-size: 12px; }
+.preview-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 0 24px 15px; border-bottom: 1px solid #dce3de; }
+.segmented { display: flex; background: #dde6e0; border-radius: 8px; padding: 3px; gap: 3px; button { border: 0; padding: 8px 12px; font-size: 12px; font-weight: 600; border-radius: 6px; background: transparent; color: #53665c; &.selected { background: #fff; color: $green; box-shadow: 0 1px 4px #294b361c; } } }
+.zoom { display: flex; align-items: center; gap: 8px; font-size: 12px; color: $muted; select { padding: 7px 8px; } }
+.paper-area { overflow: auto; flex: 1; padding: 20px 20px 34px; }
+.paper-frame { width: max-content; margin: 0 auto 26px; }
+.paper-label { display: flex; justify-content: space-between; margin-bottom: 9px; color: $muted; font-size: 11px; font-weight: 550; }
+.paper-zoom { width: max-content; }
+.preview-error { padding: 26px; border: 1px solid #e6c6b7; background: #fff8f2; border-radius: 10px; color: #8b4e33; max-width: 440px; margin: 40px auto; p { margin-top: 10px; line-height: 1.5; } }
+.settings { border-left: 1px solid $border; padding: 23px 20px; }
+.settings-heading { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; h2 { font-size: 18px; } }
+.text-button { border: 0; background: none; color: $green; font-weight: 650; padding: 5px; font-size: 12px; }
+.settings-section { padding: 18px 0; border-bottom: 1px solid $border; h3, summary { font-size: 14px; font-weight: 720; margin-bottom: 13px; } }
+.field-label { font-size: 12px; font-weight: 600; display: block; margin-bottom: 4px; }
+.number-field { display: flex; flex-direction: column; gap: 5px; font-weight: 550; font-size: 12px; margin-bottom: 10px; span { color: #56665f; } input, select { width: 100%; font-weight: 500; font-size: 13px; } }
+.range-heading { margin: 12px 0 7px; strong { font-size: 13px; display: block; } small { color: $muted; font-size: 11px; display: block; margin-top: 3px; } }
+.two-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+.pool-info { color: $green; font-size: 11px; margin-top: 4px; }
+.check { display: flex; align-items: flex-start; gap: 7px; margin: 9px 0; line-height: 1.4; font-size: 12px; input { accent-color: $green; margin: 2px 0 0; width: 14px; height: 14px; flex: none; } }
+.advanced summary { cursor: pointer; margin-bottom: 0; }
+.advanced-content { padding-top: 10px; }
+.seed, .print-note { color: $muted; font-size: 11px; margin-top: 8px; }
+@media (max-width: 1200px) { .workspace { grid-template-columns: 185px minmax(0, 1fr) 290px; } .navigation { padding: 20px 12px; } .settings { padding: 20px 15px; } .preview-heading, .preview-toolbar { padding-inline: 16px; } }
+.nav-item { margin-bottom: 5px; }
+.nav-item:not(.active) { background: transparent; border-color: transparent; color: #465c50; font-weight: 600; &:hover { background: #f2f6f3; } .nav-symbol { background: #e9efeb; } }
+.preset-row { display: flex; align-items: center; gap: 4px; margin-bottom: 5px; }
+.preset-item { flex: 1; min-width: 0; display: flex; align-items: center; gap: 8px; padding: 8px; border: 1px solid $border; border-radius: 8px; background: #f9fbfa; text-align: left; color: #2b3d33; &:hover { background: #eef5f1; border-color: #c8dcd0; } > span:last-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 12px; font-weight: 600; } small { display: block; font-size: 10px; font-weight: 500; color: $muted; } }
+.preset-delete { border: 0; background: none; color: $muted; font-size: 16px; padding: 4px 6px; border-radius: 6px; &:hover { background: #f7e6e1; color: #9c3d24; } }
+.preset-save-row { display: flex; gap: 8px; align-items: center; margin-top: 6px; .button { padding: 8px 12px; font-size: 12px; } }

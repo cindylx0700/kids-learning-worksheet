@@ -1,0 +1,9 @@
+:root { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; color: #23332f; background: #f0f3f1; font-synthesis: none; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; font-size: 14px; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 1000px; }
+button, input, select { font: inherit; }
+button { cursor: pointer; color: inherit; }
+button:disabled { cursor: not-allowed; opacity: .45; }
+input, select { color: inherit; background: white; border: 1px solid #d6dfda; border-radius: 7px; min-width: 0; padding: 9px 10px; }
+input:focus-visible, select:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid #23816a; outline-offset: 2px; }
+h1, h2, h3, p { margin: 0; }

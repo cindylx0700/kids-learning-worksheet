@@ -1,0 +1,14 @@
+# Acceptance criteria
+- Given within-10 addition, every operand and sum satisfies constraints; no 10+10. Manually verify representative regenerated samples and boundary settings; zero/negative/repetition options respected.
+- Given impossible constraints or insufficient unique pool, explain and offer repeat or change settings; never silently expand range or truncate without notice.
+- Given 50–100 missing numbers, all 51 positions appear in order; exact configured blank count after documented rounding; answer key maps positions.
+- Given 0–10 number line, 11 equally spaced ticks; 3+4 arrow ends at7, 8−3 at5; no clipping or wrong direction. Blank practice does not leak answers.
+- Given 1–20 or A–Z dot-to-dot, all labels appear once, order reconstructs intended outline; labels and dots legible, no overlapping or stray solution paths; verify several themes and ranges.
+- Given letter a,b,g,p and digits, verify chosen font against school style reference, baseline and ascender/descender alignment, true stroke direction and tracing path. No invented glyph paths.
+- Given 木 and mixed Chinese text, verify stroke order, consistent region, centered glyphs, pinyin override and missing data handling.
+- Given A4 with large font and 30 items, paginate rather than shrink below configured minimum; no overflow, orphan blocks, blank extra page or browser headers if user disables them. Print actual size and measure grid/answer space. Preview and PDF content match.
+- Default no numbering, black-white, readable spacing; title/name/date toggles work. Answer page optional and never printed on exercise page unless explicitly selected.
+- Same config+seed gives same content; regenerate changes content where pool permits; replace one item preserves all other IDs and content. Presets survive reload; invalid stored schema handled safely.
+- Word search targets and answer coordinates valid; sudoku unique solution; maze solvable; matching/cut-paste answer tiles correct; no clipped assets. Test each generator against its spec.
+- Practice pack preserves settings and produces different versions where feasible; explicit warning when uniqueness impossible; correct page order and answer mapping.
+- No network calls needed for normal generation once assets loaded; no login or API key. Asset licenses documented before distribution.
