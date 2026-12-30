@@ -262,7 +262,7 @@ function App() {
     let cancelled = false
     Promise.all(chars.map(async ch => {
       try {
-        const res = await fetch(`/hanzi-data/${encodeURIComponent(ch)}.json`)
+        const res = await fetch(`${import.meta.env.BASE_URL}hanzi-data/${encodeURIComponent(ch)}.json`)
         if (!res.ok) return [ch, null] as const
         const data = await res.json() as { strokes?: string[] }
         return [ch, Array.isArray(data.strokes) ? data.strokes : null] as const
